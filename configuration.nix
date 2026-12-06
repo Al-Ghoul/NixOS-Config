@@ -58,15 +58,6 @@
   virtualisation = {
     docker.enable = true;
     waydroid.enable = true;
-    libvirtd = {
-      enable = true;
-      qemu = {
-        vhostUserPackages = [pkgs.virtiofsd];
-        package = pkgs.qemu_kvm;
-        runAsRoot = true;
-        swtpm.enable = true;
-      };
-    };
   };
 
   hardware.graphics = {
@@ -114,12 +105,11 @@
       pulse.enable = true;
       wireplumber.enable = true;
     };
-    teamviewer.enable = true;
   };
 
   users.users.abdo = {
     isNormalUser = true;
-    extraGroups = ["wheel" "docker" "libvirtd"];
+    extraGroups = ["wheel" "docker"];
     shell = pkgs.fish;
   };
 

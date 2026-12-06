@@ -12,6 +12,7 @@
     tmux-sessionizer
     tree
     lazydocker
+    gh # GitHub CLI
 
     # Misc
     pomodoro-gtk
@@ -43,24 +44,14 @@
 
     # davinci-resolve-studio
 
-    audacity
-    virt-manager
-
     gitflow
 
-    wasistlos
     inkscape # SVG editor
 
     scrcpy # Android screen mirroring
 
-    blender
-
-    remmina
-    teamviewer
+    (pkgs.callPackage ../nix-os/blender-bin.nix {})
 
     nur.spotify-adblock
-
-    clinfo # now this is actually runnable
-    opencl-headers
   ];
 }
