@@ -13,7 +13,7 @@
     "$mod" = "SUPER";
     bind =
       [
-        "$mod, Q, exec, kitty"
+        "$mod, Q, exec, kitty -o linux_display_server=x11"
         "$mod, B, exec, brave"
         "$mod, S, togglespecialworkspace, magic"
         "$mod SHIFT, S, movetoworkspace, special:magic"
@@ -55,7 +55,6 @@
       "mpvpaper --auto-stop --mpv-options 'loop-file=inf no-config hwdec=auto' '*' '/mnt/HardDriveOne/Wallpapers/Video/PREVIEW-You-Dropped-Your-Crown-King.mp4'"
       "waybar"
       "mako"
-      "wl-paste --watch cliphist store"
     ];
     input = {
       kb_layout = "us,ara";
