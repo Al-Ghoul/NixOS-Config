@@ -69,11 +69,6 @@
     hyprland.enable = true;
     thunar.enable = true;
     fish.enable = true;
-    wireshark = {
-      enable = true;
-      dumpcap.enable = true;
-      package = pkgs.wireshark;
-    };
   };
 
   services = {

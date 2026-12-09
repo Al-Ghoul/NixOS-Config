@@ -2,7 +2,6 @@
   home.packages = with pkgs; [
     # Browsers
     brave
-    firefox-devedition
 
     grc
 
@@ -37,8 +36,6 @@
     wl-clipboard # required by cliphist's service
 
     hyprpicker
-
-    telegram-desktop
 
     gromit-mpx
 
